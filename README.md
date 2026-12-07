@@ -1,33 +1,40 @@
- Lucas Almeida 
+# Lucas Almeida
 
-Desenvolvedor full stack em formação, de Xerém, Duque de Caxias - RJ.
+Desenvolvedor full stack em formação, de Xerém, Duque de Caxias – RJ.
 
-Gosto de criar sistemas completos, do back-end ao front-end.
+Gosto de criar sistemas completos, do back-end ao front-end. Também uso IA para desenvolver software, integrar ferramentas e automatizar tarefas.
 
 ## 🛠️ Tecnologias
 
-**Back-end:** Python, FastAPI, PostgreSQL
-
-**Front-end:** HTML, CSS, JavaScript
-
-**Ferramentas:** Git, GitHub, Supabase (banco e storage), Render, VS Code
+- **Back-end** — Python, FastAPI, APIs REST e PostgreSQL
+- **Front-end** — HTML, CSS e JavaScript
+- **IA e automação** — Claude Code, agentes de IA, skills personalizadas e MCP
+- **Ferramentas** — Git, GitHub, Supabase, Render, FFmpeg e VS Code
 
 ## 📚 Aprendendo e praticando
 
 - Java
-- Python
+- Python e desenvolvimento de APIs
 - HTML, CSS e JavaScript
 
-## 🚀 Projeto em destaque
+## 🚀 Projetos em destaque
 
-**[Arena Dolla — Sistema de Replays](https://github.com/almeidadevml/arenadolla-backend)**
+### Arena Dolla — Sistema de replays para futevôlei
 
-Sistema de replays para uma arena de futevôlei: uma câmera grava o jogo o tempo todo, e com um clique os últimos 30 segundos viram um replay, que é enviado automaticamente para uma API na nuvem.
+Um clique salva os últimos 30 segundos da gravação e envia o vídeo automaticamente para uma API na nuvem.
 
-- [Serviço de captura](https://github.com/almeidadevml/arenadolla-capture): buffer contínuo com ffmpeg e botão de replay
-- [API](https://github.com/almeidadevml/arenadolla-backend): Python com FastAPI, publicada no Render
-- Banco de dados PostgreSQL e vídeos guardados no Supabase
+- [Serviço de captura](https://github.com/almeidadevml/arenadolla-capture) com Python e FFmpeg
+- [API REST](https://github.com/almeidadevml/arenadolla-backend) com FastAPI, publicada no Render
+- PostgreSQL para os metadados e Supabase Storage para os vídeos
+
+### [Grimório Estelar — RPG no Roblox Studio](https://github.com/almeidadevml/grimorio-estelar)
+
+RPG em desenvolvimento. Coordenei cinco agentes com Claude Code, integrei o fluxo ao Roblox Studio via MCP e revisei as entregas. O projeto registrou 170 testes passando em 24 suítes.
+
+### [Redaciona AI](https://redacionaai.com.br/)
+
+Sou sócio e responsável pela área digital. Cuido da direção visual e da estratégia de conteúdo. Estruturei uma automação com Claude e Windsor.ai para analisar métricas do Instagram e gerar relatórios e pautas.
 
 ## 📫 Contato
 
-- E-mail: almeidadevml@gmail.com
+- [almeidadevml@gmail.com](mailto:almeidadevml@gmail.com)
